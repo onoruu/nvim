@@ -1,1 +1,2 @@
 lua/matugen.lua
+lua/plugins/theme.lua #catpuccin theme on macbook exclusively; noctalia handles theming elsewhere
